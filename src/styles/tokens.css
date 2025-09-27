@@ -1,0 +1,31 @@
+:root {
+  --bg: #ffffff;
+  --card: #f8fafc;
+  --text: #0b0c0f;
+  --muted: #57606a;
+  --border: #e5e7eb;
+  --accent: #2563eb;
+  --accent-2: #6366f1;
+  --accent-3: #0ea5e9;
+  --radius: 14px;
+  --container: 1200px;
+  --shadow-1: 0 8px 28px rgba(2, 6, 23, 0.08);
+}
+
+:root.dark {
+  --bg: #0b0c0f;
+  --card: #0f172a;
+  --text: #f8fafc;
+  --muted: #9aa4b2;
+  --border: #1f2937;
+  --accent: #60a5fa;
+  --accent-2: #818cf8;
+  --accent-3: #38bdf8;
+  --shadow-1: 0 10px 30px rgba(0,0,0,.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
